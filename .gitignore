@@ -1,0 +1,17 @@
+# Exclude local-only directories
+/.github/
+/.venv/
+/config/
+/input/
+/orgin/
+/output/
+
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# OS junk
+.DS_Store
+Thumbs.db
